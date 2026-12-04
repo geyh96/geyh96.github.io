@@ -24,7 +24,7 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
 
 ## Work Experience
 
-- Postdoc Fellow,  2023.08 - Now
+- Postdoc Fellow,  2023.08 - 2027.06 (Expected)
   - The Hong Kong Polytechnic University
   - Postdoc Advisor: Prof. Jian HUANG.
 
@@ -35,9 +35,6 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
 - Ph.D in Statistics, Shanghai University of Finance and Economics, 2017.09 - 2023.06
   - Ph.D Supervisor: Prof. Xingdong FENG.
 - B.A in Statistics, Southwestern University of Finance and Economics, 2013.09 - 2017.06
-
-  <!-- - Ph.D Thesis: "Model Structure Learning for High Dimensional Complex Data". -->
-
 
 
 ## Publications
@@ -116,15 +113,15 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
    **Major Revision** in **Oxford Bulletin of Economics and Statistics**
    (Alphabetical Order). 
 
-
-
-<!-- 
-
-
 1. **Yeheng GE**, Jian HUANG, and Shuyuan WU.
    Learning Deep Sufficient Representation with Differential Privacy Guarantee.  
    **Completed**
    (Alphabetical Order).
+
+<!-- 
+
+
+
 
 1. Xueyu ZHOU, **Yeheng GE**, and Jian HUANG.
    Prediction Powered Training for Semi-Supervised Generative Models.
