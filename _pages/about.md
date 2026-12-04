@@ -117,12 +117,14 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
   A Statistical Framework for Training Data Auditing in Large Language Model.  
    **Completed**
    (Co-first Author).
+
+
+
 <!-- 
 1. Xueyu ZHOU, **Yeheng GE**, and Jian HUANG.
    Prediction Powered Training for Semi-Supervised Generative Models.
    **In Preparation**
    (Co-first Author). 
-
 
 2. **Yeheng GE**, Jiayi HUANG and Xingdong FENG.
    Adaptive Curve-Aligned Transfer Learning for Quantile Regression.
@@ -131,4 +133,4 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
 
 4. **Yeheng GE** and Jian HUANG.
    Sufficient Representation Learning for Treatment Effect Estimation Integrating External Data.
-   **In Preparation**. -->
+   **In Preparation**.  -->
