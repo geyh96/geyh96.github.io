@@ -118,10 +118,6 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
    **Completed**
    (Co-first Author).
 <!-- 
-
-
-
-
 1. Xueyu ZHOU, **Yeheng GE**, and Jian HUANG.
    Prediction Powered Training for Semi-Supervised Generative Models.
    **In Preparation**
