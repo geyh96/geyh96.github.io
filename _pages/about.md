@@ -33,7 +33,7 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
 ## Education
 
 - Ph.D in Statistics, Shanghai University of Finance and Economics, 2017.09 - 2023.06
-  - Ph.D Supervisor: Prof. [Jian HUANG](https://sites.google.com/view/prof-jian-huang).
+  - Ph.D Supervisor: Prof. [Xingdong FENG](https://ddgene.github.io).
 - B.A in Statistics, Southwestern University of Finance and Economics, 2013.09 - 2017.06
 
 
