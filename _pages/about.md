@@ -26,14 +26,14 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
 
 - Postdoc Fellow,  2023.08 - 2027.06 (Expected)
   - The Hong Kong Polytechnic University
-  - Postdoc Advisor: Prof. Jian HUANG.
+  - Postdoc Advisor: Prof. [Jian HUANG](https://sites.google.com/view/prof-jian-huang).
 
 
 
 ## Education
 
 - Ph.D in Statistics, Shanghai University of Finance and Economics, 2017.09 - 2023.06
-  - Ph.D Supervisor: Prof. Xingdong FENG.
+  - Ph.D Supervisor: Prof. [Jian HUANG](https://sites.google.com/view/prof-jian-huang).
 - B.A in Statistics, Southwestern University of Finance and Economics, 2013.09 - 2017.06
 
 
