@@ -108,7 +108,7 @@ Before that, I got my Ph.D from Shanghai University of Finance and Economics, un
    **Major Revision** in **Oxford Bulletin of Economics and Statistics**
    (Alphabetical Order). 
 
-1. **Yeheng GE**, Shuyuan WU, Jian HUANG.
+1. **Yeheng GE**, Shuyuan WU, and Jian HUANG.
    Learning Deep Sufficient Representation with Differential Privacy Guarantee.  
    **Completed**
 
